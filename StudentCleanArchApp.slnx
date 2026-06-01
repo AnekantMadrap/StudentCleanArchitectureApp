@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudentCleanArchApp.Application/StudentCleanArchApp.Application.csproj" />
+  <Project Path="StudentCleanArchApp.core/StudentCleanArchApp.core.csproj" />
+  <Project Path="StudentCleanArchApp.infrastructure/StudentCleanArchApp.infrastructure.csproj" />
+  <Project Path="StudentCleanArchApp/StudentCleanArchApp.csproj" />
+</Solution>
